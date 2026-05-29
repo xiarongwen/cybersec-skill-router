@@ -1,0 +1,175 @@
+{
+  "version": "1.0.0",
+  "description": "工具自举清单 — 定义每个工具的安装方式和验证方法",
+  "tools": {
+    "jadx": {
+      "name": "jadx",
+      "description": "Java/APK 反编译器",
+      "category": "apk-reverse",
+      "install_type": "github-release-zip",
+      "repo": "skylot/jadx",
+      "binary": "bin/jadx",
+      "verify_cmd": "jadx --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "apktool": {
+      "name": "apktool",
+      "description": "APK 解包/重打包",
+      "category": "apk-reverse",
+      "install_type": "github-release-jar",
+      "repo": "iBotPeaches/Apktool",
+      "binary": "apktool.jar",
+      "verify_cmd": "apktool --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "frida": {
+      "name": "frida",
+      "description": "动态 Hook 框架",
+      "category": "reverse-engineering",
+      "install_type": "pip-package",
+      "package": "frida-tools",
+      "verify_cmd": "frida --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "radare2": {
+      "name": "radare2",
+      "description": "CLI 二进制分析框架",
+      "category": "reverse-engineering",
+      "install_type": "github-release",
+      "repo": "radareorg/radare2",
+      "binary": "r2",
+      "verify_cmd": "r2 -v",
+      "platforms": ["windows", "linux", "macos"],
+      "apt_package": "radare2"
+    },
+    "nmap": {
+      "name": "nmap",
+      "description": "网络扫描器",
+      "category": "pentest-tools",
+      "install_type": "apt-package",
+      "package": "nmap",
+      "verify_cmd": "nmap --version",
+      "platforms": ["linux", "macos"],
+      "winget_id": "Insecure.Nmap"
+    },
+    "sqlmap": {
+      "name": "sqlmap",
+      "description": "SQL 注入自动化",
+      "category": "pentest-tools",
+      "install_type": "git-clone",
+      "repo": "sqlmapproject/sqlmap",
+      "verify_cmd": "python sqlmap.py --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "nuclei": {
+      "name": "nuclei",
+      "description": "模板化漏洞扫描器",
+      "category": "pentest-tools",
+      "install_type": "github-release",
+      "repo": "projectdiscovery/nuclei",
+      "verify_cmd": "nuclei -version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "ffuf": {
+      "name": "ffuf",
+      "description": "Web 模糊测试",
+      "category": "pentest-tools",
+      "install_type": "github-release",
+      "repo": "ffuf/ffuf",
+      "verify_cmd": "ffuf -V",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "hashcat": {
+      "name": "hashcat",
+      "description": "GPU 密码破解",
+      "category": "pentest-tools",
+      "install_type": "apt-package",
+      "package": "hashcat",
+      "verify_cmd": "hashcat --version",
+      "platforms": ["linux"],
+      "winget_id": "hashcat.hashcat"
+    },
+    "pwntools": {
+      "name": "pwntools",
+      "description": "CTF/Pwn exploit 开发框架",
+      "category": "pwn-chain",
+      "install_type": "pip-package",
+      "package": "pwntools",
+      "verify_cmd": "python -c 'import pwn; print(pwn.version)'",
+      "platforms": ["linux", "macos"]
+    },
+    "binwalk": {
+      "name": "binwalk",
+      "description": "固件分析/提取",
+      "category": "firmware-pentest",
+      "install_type": "pip-package",
+      "package": "binwalk",
+      "verify_cmd": "binwalk --help",
+      "platforms": ["linux", "macos"]
+    },
+    "yara": {
+      "name": "yara",
+      "description": "恶意软件模式匹配",
+      "category": "malware-analysis",
+      "install_type": "apt-package",
+      "package": "yara",
+      "verify_cmd": "yara --version",
+      "platforms": ["linux", "macos"]
+    },
+    "playwright": {
+      "name": "playwright",
+      "description": "浏览器自动化",
+      "category": "browser-automation",
+      "install_type": "npm-global",
+      "package": "@playwright/test",
+      "verify_cmd": "npx playwright --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "gdb": {
+      "name": "gdb",
+      "description": "GNU 调试器",
+      "category": "reverse-engineering",
+      "install_type": "apt-package",
+      "package": "gdb",
+      "verify_cmd": "gdb --version",
+      "platforms": ["linux"]
+    },
+    "angr": {
+      "name": "angr",
+      "description": "符号执行引擎",
+      "category": "reverse-engineering",
+      "install_type": "pip-package",
+      "package": "angr",
+      "verify_cmd": "python -c 'import angr; print(angr.__version__)'",
+      "platforms": ["linux", "macos"]
+    },
+    "ghidra": {
+      "name": "ghidra",
+      "description": "NSA 逆向工程工具",
+      "category": "reverse-engineering",
+      "install_type": "github-release-zip",
+      "repo": "NationalSecurityAgency/ghidra",
+      "verify_cmd": "ghidra --version",
+      "platforms": ["windows", "linux", "macos"]
+    },
+    "adb": {
+      "name": "adb",
+      "description": "Android 调试桥",
+      "category": "apk-reverse",
+      "install_type": "apt-package",
+      "package": "android-tools-adb",
+      "verify_cmd": "adb version",
+      "platforms": ["linux", "macos"],
+      "winget_id": "Google.PlatformTools"
+    },
+    "metasploit": {
+      "name": "metasploit",
+      "description": "漏洞利用框架",
+      "category": "pentest-tools",
+      "install_type": "installer",
+      "verify_cmd": "msfconsole --version",
+      "platforms": ["linux"],
+      "notes": "Kali 预装"
+    }
+  }
+}

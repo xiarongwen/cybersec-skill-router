@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cybersec-skill-router": {
+      "command": "echo",
+      "args": ["Skill router loaded - no MCP server needed for routing"],
+      "disabled": true,
+      "description": "Placeholder - actual tools use their own MCP servers"
+    }
+  }
+}

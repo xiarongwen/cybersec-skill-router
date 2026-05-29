@@ -1,0 +1,47 @@
+name: Auto-merge Field Journal PRs
+
+on:
+  pull_request:
+    paths:
+      - 'skills/field-journal/**'
+
+jobs:
+  validate-and-merge:
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.head.repo.full_name != github.repository
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate field journal entry
+        run: |
+          echo "Validating field journal entry..."
+          PR_FILES=$(gh pr view ${{ github.event.pull_request.number }} --json files -q '.files[].path')
+
+          for file in $PR_FILES; do
+            if [[ "$file" == skills/field-journal/*.md ]]; then
+              # 检查必须包含的字段
+              if ! grep -q "## 任务描述" "$file"; then
+                echo "ERROR: $file missing '## 任务描述' section"
+                exit 1
+              fi
+              if ! grep -q "## 踩坑记录\|## 最终方案" "$file"; then
+                echo "ERROR: $file missing solution section"
+                exit 1
+              fi
+              # 检查脱敏 — 不应包含真实 IP/域名
+              if grep -qE '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' "$file"; then
+                echo "WARNING: $file may contain real IP addresses"
+              fi
+              echo "OK: $file passed validation"
+            fi
+          done
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Auto-merge
+        if: success()
+        run: |
+          gh pr merge ${{ github.event.pull_request.number }} --squash --auto
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

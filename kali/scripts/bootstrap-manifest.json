@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "description": "Kali Linux 工具自举清单 — 大量工具预装，仅需补齐少数",
+  "tools": {
+    "jadx": {
+      "install_type": "github-release-zip",
+      "repo": "skylot/jadx",
+      "apt_fallback": "jadx",
+      "verify_cmd": "jadx --version"
+    },
+    "apktool": {
+      "install_type": "apt-package",
+      "package": "apktool",
+      "verify_cmd": "apktool --version"
+    },
+    "frida": {
+      "install_type": "pip-package",
+      "package": "frida-tools",
+      "verify_cmd": "frida --version"
+    },
+    "radare2": {
+      "install_type": "pre-installed",
+      "verify_cmd": "r2 -v",
+      "notes": "Kali 预装"
+    },
+    "nmap": {
+      "install_type": "pre-installed",
+      "verify_cmd": "nmap --version",
+      "notes": "Kali 预装"
+    },
+    "sqlmap": {
+      "install_type": "pre-installed",
+      "verify_cmd": "sqlmap --version",
+      "notes": "Kali 预装"
+    },
+    "nuclei": {
+      "install_type": "github-release",
+      "repo": "projectdiscovery/nuclei",
+      "verify_cmd": "nuclei -version"
+    },
+    "ffuf": {
+      "install_type": "github-release",
+      "repo": "ffuf/ffuf",
+      "verify_cmd": "ffuf -V"
+    },
+    "hashcat": {
+      "install_type": "pre-installed",
+      "verify_cmd": "hashcat --version",
+      "notes": "Kali 预装"
+    },
+    "metasploit": {
+      "install_type": "pre-installed",
+      "verify_cmd": "msfconsole --version",
+      "notes": "Kali 预装"
+    },
+    "pwntools": {
+      "install_type": "pip-package",
+      "package": "pwntools",
+      "verify_cmd": "python3 -c 'import pwn'"
+    },
+    "binwalk": {
+      "install_type": "pre-installed",
+      "verify_cmd": "binwalk --help",
+      "notes": "Kali 预装"
+    },
+    "yara": {
+      "install_type": "apt-package",
+      "package": "yara",
+      "verify_cmd": "yara --version"
+    },
+    "gdb": {
+      "install_type": "pre-installed",
+      "verify_cmd": "gdb --version",
+      "notes": "Kali 预装"
+    },
+    "ghidra": {
+      "install_type": "apt-package",
+      "package": "ghidra",
+      "verify_cmd": "ghidra --version"
+    },
+    "burpsuite": {
+      "install_type": "pre-installed",
+      "verify_cmd": "which burpsuite",
+      "notes": "Kali 预装"
+    },
+    "hydra": {
+      "install_type": "pre-installed",
+      "verify_cmd": "hydra -h",
+      "notes": "Kali 预装"
+    },
+    "john": {
+      "install_type": "pre-installed",
+      "verify_cmd": "john --help",
+      "notes": "Kali 预装 (John the Ripper)"
+    },
+    "wireshark": {
+      "install_type": "pre-installed",
+      "verify_cmd": "wireshark --version",
+      "notes": "Kali 预装"
+    }
+  }
+}
