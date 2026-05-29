@@ -12,7 +12,7 @@
 
 | 日期 | 场景 | 文件 | 关键词 |
 |------|------|------|--------|
-| — | _暂无记录_ | — | — |
+| 2026-05-29 | SSL Pinning 绕过 (OkHttp3) | `2026-05-29_apk-ssl-pinning-bypass.md` | APK, Frida, SSL, OkHttp3, Root检测 |
 
 ## JS 逆向
 

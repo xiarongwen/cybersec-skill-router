@@ -30,6 +30,7 @@
 | LLM / AI 应用 | `llm-security/` — OWASP LLM Top 10 | — |
 | API / REST / GraphQL | `api-security/` — BOLA/JWT/OAuth | `pentest-tools/` |
 | 供应链 / SBOM / CI-CD | `supply-chain-security/` | — |
+| 完整渗透 / 多阶段攻击 | `attack-chain/` — 攻击链编排 | `pentest-tools/` |
 | CTF 竞赛 | `../CTF-Sandbox-Orchestrator/ctf-sandbox-orchestrator/SKILL.md` | — |
 | 云 / 容器 / K8s | `../CTF-Sandbox-Orchestrator/competition-agent-cloud/SKILL.md` | — |
 | Windows / AD / 域 | `../CTF-Sandbox-Orchestrator/competition-identity-windows/SKILL.md` | — |
@@ -57,6 +58,9 @@
 | "SQL 注入" | `pentest-tools/SKILL.md` — SQLMap 章节 |
 | "密码破解" | `pentest-tools/SKILL.md` — Hashcat/Hydra 章节 |
 | "漏洞扫描" | `pentest-tools/SKILL.md` — Nuclei 章节 |
+| "供应链安全检查" | `supply-chain-security/SKILL.md` |
+| "完整渗透 / 从外打到内" | `attack-chain/SKILL.md` |
+| "HW / 攻防演练" | `attack-chain/SKILL.md` |
 | "画图 / 流程图 / 架构图" | `diagram-generator/SKILL.md` |
 | "符号迁移 / 跨版本对比" | `binary-diff/SKILL.md` |
 | "补丁差分 / N-day" | `patch-diff-exploit/SKILL.md` |
