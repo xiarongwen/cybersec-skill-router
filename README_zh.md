@@ -19,7 +19,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cybersec-skill-router.git
+git clone https://github.com/xiarongwen/cybersec-skill-router.git
 cd cybersec-skill-router
 ```
 
