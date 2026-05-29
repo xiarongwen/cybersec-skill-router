@@ -13,6 +13,7 @@
 | 日期 | 场景 | 文件 | 关键词 |
 |------|------|------|--------|
 | 2026-05-29 | SSL Pinning 绕过 (OkHttp3) | `2026-05-29_apk-ssl-pinning-bypass.md` | APK, Frida, SSL, OkHttp3, Root检测 |
+| 2026-05-29 | DCloud UniApp 逆向 (华云学习) | `2026-05-29_uniapp-huayun-student-reverse.md` | APK, UniApp, DCloud, Vue3, 教育APP |
 
 ## JS 逆向
 
